@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Test / build artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Rebuildable trained model (joblib files can be version-sensitive)
+models/*.joblib
+
+# Generated analysis results (keep the directory placeholder)
+outputs/*
+!outputs/.gitkeep
